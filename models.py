@@ -1,3 +1,7 @@
+import os
+
+os.environ["GENSIM_DATA_DIR"] = os.path.join(os.path.dirname(os.path.abspath(__file__)), "gensim-data")
+
 from slog import global_logger
 import gensim.downloader as api
 from gensim.models.keyedvectors import KeyedVectors as ModelType

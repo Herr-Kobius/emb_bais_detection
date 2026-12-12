@@ -3,3 +3,5 @@
 /test.py
 /todo.txt
 /word_lists
+/gensim-data
+/__pycache__
